@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+  </head>
+  <body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo-wrapper">
+          <div class="logo-icon">
+            <img class="img-icon" src="./portfolio.img/spectre.svg" alt="" />
+          </div>
+          <a href="#" class="nav-logo">
+            <span class="logo-text">pectre</span>
+          </a>
+        </div>
+        <ul class="nav-menu">
+          <li class="nav-item">
+            <a href="#home" class="nav-link">
+              <i class="fa-solid fa-house"></i>
+              Home
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#explore" class="nav-link">
+              <i class="fa-solid fa-compass"></i>
+              Explore
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#projects" class="nav-link">
+              <i class="fa-solid fa-layer-group"></i>
+              Projects
+            </a>
+            <div class="dropdown">
+              <a href="#" class="dropdown-item">
+                <i class="fa-solid fa-palette"></i>
+                Design Tools
+              </a>
+              <a href="#" class="dropdown-item">
+                <i class="fa-solid fa-code"></i>
+                Development
+              </a>
+              <a href="#" class="dropdown-item">
+                <i class="fa-solid fa-chart-bar"></i>
+                Analytics
+              </a>
+            </div>
+          </li>
+          <li class="nav-item">
+            <a href="#community" class="nav-link">
+              <i class="fa-solid fa-users"></i>
+              Community
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#contact" class="nav-link">
+              <i class="fa-solid fa-envelope"></i>
+              Contact
+            </a>
+          </li>
+        </ul>
+        <div class="nav-actions">
+          <a
+            href="./portfolio.img/Spectre_Resume.pdf"
+            download="Spectre_Resume.pdf"
+            class="btn btn-resume"
+          >
+            <i class="fa-solid fa-file-arrow-down"></i>
+            Resume
+          </a>
+          <button class="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <button class="btn btn-login">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            Login
+          </button>
+          <button class="btn btn-signup">
+            <i class="fa-solid fa-user-plus"></i>
+            Sign Up
+          </button>
+        </div>
+        <div class="mobile-right">
+          <button class="theme-toggle">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div class="mobile-menu">
+        <!-- Resume Link - Prominent at Top -->
+        <a
+          href="./portfolio.img/Spectre_Resume.pdf"
+          download="Spectre_Resume.pdf"
+          class="mobile-nav-link resume-link"
+        >
+          <i class="fa-solid fa-file-arrow-down"></i>
+          Download Resume
+        </a>
+
+        <!-- Regular Navigation Links -->
+        <a href="#home" class="mobile-nav-link">
+          <i class="fa-solid fa-house"></i>
+          Home
+        </a>
+        <a href="#explore" class="mobile-nav-link">
+          <i class="fa-solid fa-compass"></i>
+          Explore
+        </a>
+        <a href="#projects" class="mobile-nav-link">
+          <i class="fa-solid fa-layer-group"></i>
+          Projects
+        </a>
+        <a href="#community" class="mobile-nav-link">
+          <i class="fa-solid fa-users"></i>
+          Community
+        </a>
+        <a href="#contact" class="mobile-nav-link">
+          <i class="fa-solid fa-envelope"></i>
+          Contact
+        </a>
+
+        <!-- Login/Signup Buttons -->
+        <div class="mobile-actions">
+          <button class="btn btn-login">
+            <i class="fa-solid fa-right-to-bracket"></i>
+            Login
+          </button>
+          <button class="btn btn-signup">
+            <i class="fa-solid fa-user-plus"></i>
+            Sign Up
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <!-- Left Content -->
+        <div class="hero-content">
+          <h1>Hello, I'm Spectre</h1>
+          <p>
+            A passionate Frontend Developer from Lagos, Nigeria. I create fast,
+            modern, and engaging web experiences with
+            <strong
+              >HTML, CSS, JavaScript, NodeJs, Node Express &amp; React</strong
+            >.
+          </p>
+          <div class="hero-buttons">
+            <a
+              href="./portfolio.img/Spectre_Resume.pdf"
+              download="Spectre_Resume.pdf"
+              class="btn btn-primary"
+            >
+              <i class="fa-solid fa-download"></i>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fa-solid fa-envelope"></i>
+              Contact Me
+            </a>
+          </div>
+        </div>
+        <!-- Right Image -->
+        <div class="hero-image">
+          <img
+            src="./portfolio.img/spectre-img-removebg-preview.png"
+            alt="Portfolio Hero"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+      <div class="skills-container">
+        <h2 class="skills-title">My Skills & Technologies</h2>
+        <p class="skills-subtitle">
+          Tools and technologies I use to bring ideas to life 💡
+        </p>
+
+        <div class="skills-grid">
+          <!-- Frontend Skills -->
+          <div class="skill-category">
+            <div class="category-header">
+              <i class="fa-solid fa-code"></i>
+              <h3>Frontend Development</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="fa-brands fa-html5"></i>
+                <span>HTML5</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-css3-alt"></i>
+                <span>CSS3</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-js"></i>
+                <span>JavaScript</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-react"></i>
+                <span>React</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-bootstrap"></i>
+                <span>Bootstrap</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend Skills -->
+          <div class="skill-category">
+            <div class="category-header">
+              <i class="fa-solid fa-server"></i>
+              <h3>Backend Development</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="fa-brands fa-node-js"></i>
+                <span>Node.js</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-database"></i>
+                <span>Express</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-database"></i>
+                <span>PostgreSQL</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-plug"></i>
+                <span>REST APIs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile Development -->
+          <div class="skill-category">
+            <div class="category-header">
+              <i class="fa-solid fa-mobile-screen"></i>
+              <h3>Mobile Development</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="fa-solid fa-mobile"></i>
+                <span>Flutter</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-android"></i>
+                <span>Android</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-apple"></i>
+                <span>iOS</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tools & Others -->
+          <div class="skill-category">
+            <div class="category-header">
+              <i class="fa-solid fa-toolbox"></i>
+              <h3>Tools & Technologies</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <i class="fa-brands fa-git-alt"></i>
+                <span>Git</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-brands fa-github"></i>
+                <span>GitHub</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-terminal"></i>
+                <span>VS Code</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-chart-line"></i>
+                <span>Responsive Design</span>
+              </div>
+              <div class="skill-item">
+                <i class="fa-solid fa-puzzle-piece"></i>
+                <span>UI/UX Design</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Explore Section -->
+    <section id="explore" class="explore">
+      <div class="explore-container">
+        <h2 class="explore-title">Explore My Portfolio</h2>
+        <p class="explore-subtitle">
+          Discover my work, skills, and journey as a developer 🚀
+        </p>
+        <div class="explore-grid">
+          <!-- Card 1 -->
+          <div class="explore-card">
+            <div class="icon">💻</div>
+            <h3>Projects</h3>
+            <p>
+              Check out my latest web development projects with modern UI and
+              functionality.
+            </p>
+            <a href="#" class="explore-btn">View Projects →</a>
+          </div>
+          <!-- Card 2 -->
+          <div class="explore-card">
+            <div class="icon">⚡</div>
+            <h3>Skills</h3>
+            <p>
+              Explore my technical stack including HTML, CSS, JavaScript, React,
+              NodeJs, Node Express and more.
+            </p>
+            <a href="#" class="explore-btn">View Skills →</a>
+          </div>
+          <!-- Card 3 -->
+          <div class="explore-card">
+            <div class="icon">👨‍💻</div>
+            <h3>About Me</h3>
+            <p>
+              Learn more about my journey, passion for coding, and my goals as a
+              developer.
+            </p>
+            <a href="#" class="explore-btn">Read More →</a>
+          </div>
+          <!-- Card 4 -->
+          <div class="explore-card">
+            <div class="icon">📩</div>
+            <h3>Contact</h3>
+            <p>
+              Have a project or collaboration in mind? Let's get in touch today!
+            </p>
+            <a href="#" class="explore-btn">Contact Me →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="projects-container">
+        <h2 class="projects-title">My Projects</h2>
+        <p class="projects-subtitle">
+          Real-world applications showcasing modern web development and
+          problem-solving skills
+        </p>
+        <div class="projects-grid">
+          <!-- Project Card 1: Sneakers E-Commerce -->
+          <div class="project-card">
+            <img
+              src="./portfolio.img/Screenshot 2025-11-28 at 7.57.11 PM~2.png"
+              alt="Sneakers E-Commerce Project"
+            />
+            <div class="project-content">
+              <h3>Sneakers E-Commerce Platform</h3>
+              <div class="tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+              <p class="project-description">
+                A fully responsive e-commerce platform featuring interactive
+                sliding carousels for seamless product navigation, secure
+                temporary payment gateway for card storage, and optimized user
+                experience across all devices using pure CSS media queries.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Dynamic carousel navigation system</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Secure payment gateway integration</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Mobile-first responsive design</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Deployed on Hostinger</span>
+                </div>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-btn btn-primary">
+                  <i class="fa-brands fa-github"></i>
+                  View Code
+                </a>
+                <a href="#" class="project-btn btn-secondary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2: Clothing Store Website -->
+          <div class="project-card">
+            <img
+              src="./portfolio.img/Screenshot 2025-11-28 at 7.58.51 PM~2.png"
+              alt="Clothing Store Website Project"
+            />
+            <div class="project-content">
+              <h3>Modern Clothing Store</h3>
+              <div class="tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+              <p class="project-description">
+                An elegant clothing e-commerce site with smart product
+                organization using grid layouts. Features pagination sliders for
+                efficient browsing through large product catalogs, dedicated
+                product detail pages, and responsive design using CSS media
+                queries.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Smart grid layout (New Arrivals vs In-Stock)</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Advanced pagination system</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Individual product detail pages</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Shopping cart with quantity controls</span>
+                </div>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-btn btn-primary">
+                  <i class="fa-brands fa-github"></i>
+                  View Code
+                </a>
+                <a href="#" class="project-btn btn-secondary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3: Full Fashion E-Commerce -->
+          <div class="project-card">
+            <img
+              src="./portfolio.img/Screenshot 2025-11-28 at 7.59.16 PM~2.png"
+              alt="Full Fashion E-Commerce Project"
+            />
+            <div class="project-content">
+              <h3>Premium Fashion Marketplace</h3>
+              <div class="tech-stack">
+                <span class="tech-badge">HTML5</span>
+                <span class="tech-badge">CSS3</span>
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Bootstrap</span>
+              </div>
+              <p class="project-description">
+                A comprehensive fashion marketplace offering wristwatches,
+                clothing, and premium footwear. Built with Bootstrap for optimal
+                responsiveness, featuring sophisticated product management,
+                pagination for featured items, and detailed product pages with
+                pricing and descriptions.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span
+                    >Multi-category products (watches, clothing, footwear)</span
+                  >
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Bootstrap responsive framework</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Featured products with pagination</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Quality brand integration</span>
+                </div>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-btn btn-primary">
+                  <i class="fa-brands fa-github"></i>
+                  View Code
+                </a>
+                <a href="#" class="project-btn btn-secondary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 4: Transportation App & Website -->
+          <div class="project-card featured-project">
+            <div class="featured-badge">
+              <i class="fa-solid fa-star"></i>
+              Featured Project
+            </div>
+            <img
+              src="./portfolio.img/Screenshot 2025-11-28 at 8.00.02 PM~2.png"
+              alt="Transportation App Project"
+            />
+            <div class="project-content">
+              <h3>T-Ride Transportation Platform</h3>
+              <div class="tech-stack">
+                <span class="tech-badge">React</span>
+                <span class="tech-badge">Node.js</span>
+                <span class="tech-badge">Express</span>
+                <span class="tech-badge">Flutter</span>
+                <span class="tech-badge">PostgreSQL</span>
+                <span class="tech-badge">Monnify API</span>
+              </div>
+              <p class="project-description">
+                A full-stack transportation ecosystem with cross-platform mobile
+                app. Features multi-role authentication (User, Driver, Park
+                Agent), real-time ride tracking, advanced notification system,
+                and integrated financial services. Addresses safety concerns
+                with route tracking for security and lost item recovery.
+              </p>
+              <div class="project-highlights">
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Three-tier user role system</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Real-time GPS tracking & notifications</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span
+                    >Multi-service payment (Airtime, Data, Cable, Banking)</span
+                  >
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Monnify payment gateway integration</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>Safety features (lost items & emergency tracking)</span>
+                </div>
+                <div class="highlight-item">
+                  <i class="fa-solid fa-check-circle"></i>
+                  <span>PostgreSQL + Render deployment</span>
+                </div>
+              </div>
+              <div class="project-impact">
+                <p>
+                  <strong>Impact:</strong> Enhanced passenger safety with
+                  real-time tracking, enabling quick response to emergencies and
+                  easy recovery of forgotten items through driver-passenger
+                  communication.
+                </p>
+              </div>
+              <div class="project-links">
+                <a href="#" class="project-btn btn-primary">
+                  <i class="fa-brands fa-github"></i>
+                  View Code
+                </a>
+                <a href="#" class="project-btn btn-secondary">
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                  Live Demo
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Community Section -->
+    <section id="community" class="community">
+      <div class="community-container">
+        <h2 class="community-title">Join My Community</h2>
+        <p class="community-subtitle">
+          Connect, collaborate, and follow my journey across platforms 🚀
+        </p>
+        <div class="community-grid">
+          <!-- Card 1 -->
+          <div class="community-card">
+            <div class="icon">🐙</div>
+            <h3>GitHub</h3>
+            <p>
+              Check out my open-source projects and contributions to the
+              developer community.
+            </p>
+            <a
+              href="https://github.com/spe-ctre"
+              target="_blank"
+              class="community-btn"
+              >Follow →</a
+            >
+          </div>
+          <!-- Card 2 -->
+          <div class="community-card">
+            <div class="icon">💼</div>
+            <h3>LinkedIn</h3>
+            <p>
+              Connect with me professionally and see my work experience and
+              achievements.
+            </p>
+            <a
+              href="https://www.linkedin.com/in/abdullah-abdulkareem-4b41a238b"
+              target="_blank"
+              class="community-btn"
+              >Connect →</a
+            >
+          </div>
+          <!-- Card 3 -->
+          <div class="community-card">
+            <div class="icon">🎥</div>
+            <h3>YouTube</h3>
+            <p>
+              Watch coding tutorials, project walkthroughs, and live coding
+              sessions.
+            </p>
+            <a
+              href="https://youtube.com/@abdullahabdulkareem-pv8ox"
+              target="_blank"
+              class="community-btn"
+              >Subscribe →</a
+            >
+          </div>
+          <!-- Card 4 -->
+          <div class="community-card">
+            <div class="icon">🐦</div>
+            <h3>Twitter</h3>
+            <p>Follow for updates, tips, and engaging developer discussions.</p>
+            <a
+              href="https://x.com/spectres_pen"
+              target="_blank"
+              class="community-btn"
+              >Follow →</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="contact-container">
+        <h2 class="contact-title">Let's Work Together</h2>
+        <p class="contact-subtitle">
+          Have a project idea or just want to say hi? Reach out! 🚀
+        </p>
+        <div class="contact-grid">
+          <!-- Left: Contact Info -->
+          <div class="contact-info-card">
+            <h3>Contact Info</h3>
+            <p>Feel free to reach out via email, phone, or social media.</p>
+            <div class="info-item">
+              <span class="icon">📍</span>
+              <p>Lagos, Ikeja, Nigeria</p>
+            </div>
+            <div class="info-item">
+              <span class="icon">✉️</span>
+              <p>biodunkareem12@gmail.com</p>
+            </div>
+            <div class="info-item">
+              <span class="icon">📞</span>
+              <p>+2347010206768</p>
+            </div>
+            <div class="social-links">
+              <a
+                href="https://github.com/spe-ctre"
+                target="_blank"
+                class="social-btn"
+                >🐙 GitHub</a
+              >
+              <a
+                href="https://www.linkedin.com/in/abdullah-abdulkareem-4b41a238b"
+                target="_blank"
+                class="social-btn"
+                >💼 LinkedIn</a
+              >
+              <a
+                href="https://youtube.com/@abdullahabdulkareem-pv8ox"
+                target="_blank"
+                class="social-btn"
+                >🎥 YouTube</a
+              >
+              <a
+                href="https://x.com/spectres_pen"
+                target="_blank"
+                class="social-btn"
+                >🐦 Twitter</a
+              >
+            </div>
+          </div>
+          <!-- Right: Contact Form -->
+          <div class="contact-form-card">
+            <h3>Send Me a Message</h3>
+            <form class="contact-form">
+              <div class="form-group">
+                <input required="" type="text" placeholder="Your Name" />
+                <input required="" type="email" placeholder="Your Email" />
+              </div>
+              <textarea
+                required=""
+                rows="6"
+                placeholder="Your Message"
+              ></textarea>
+              <button class="btn btn-gradient" type="submit">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
